@@ -7,10 +7,17 @@ priorite: haute
 phase: Lancement
 roles: [sponsor]
 sp_id: ""
-op_id: ""
+op_id: "487944"
 source: "session du 30/11/2026 — verbatim : « préparer une demande d'initialisation de celui rtbf au portefeuille de projets innovation techno » (affinité : registre HIT du 25/09 — « déclarer ce que je fais avec ce 2ndb » = action Moosh, même mécanique de déclaration)"
 créé: 2026-11-30
 mis_a_jour: 2026-11-30
+op_id_doublon: []
+op_id_closed: []
+op_url: https://projet.rtbf.be/work_packages/487944
+op_type: "? (?)"
+op_statut: "?"
+op_cree: "2026-12-02"
+op_modifie: "2026-12-02"
 ---
 
 # WP-0070 — Demande d'initialisation RTBF au portefeuille « innovation techno »
