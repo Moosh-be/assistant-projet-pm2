@@ -6,17 +6,18 @@ priorite: haute
 phase: Lancement
 roles: [cp]
 sp_id: ""
-op_id: "487882"
+op_id: "SUIVIPRJ-176"
 source: "session du 26/10/2026 — scénario utilisateur (dézipper / checkout → installer)"
 créé: 2026-10-26
-mis_a_jour: 2026-11-01
-op_id_doublon: []
+mis_a_jour: "2026-11-01 (miroir CSV 02/12)"
+op_id_doublon: [SUIVIPRJ-35, SUIVIPRJ-104]
 op_id_closed: []
-op_url: https://projet.rtbf.be/work_packages/487882
-op_type: "? (?)"
-op_statut: "?"
+op_url: https://projet.rtbf.be/work_packages/SUIVIPRJ-176
+op_type: "Tâche"
+op_statut: "Nouveau"
 op_cree: "2026-12-02"
 op_modifie: "2026-12-02"
+op_id_num: "487882"
 ---
 
 # WP-0004 — Installation / initialisation de l'espace de travail

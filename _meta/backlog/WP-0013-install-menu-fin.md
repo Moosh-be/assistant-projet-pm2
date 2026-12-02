@@ -6,17 +6,18 @@ priorite: haute
 phase: Lancement
 roles: [cp]
 sp_id: ""
-op_id: "487889"
+op_id: "SUIVIPRJ-183"
 source: "décision utilisateur du 01/11/2026 — « l'install = initialisation de la config transversale ; elle se finit en présentant le menu et en conseillant scan (projets existants) ou création d'un premier projet »"
 créé: 2026-11-01
-mis_a_jour: 2026-11-01
-op_id_doublon: []
+mis_a_jour: "2026-11-01 (miroir CSV 02/12)"
+op_id_doublon: [SUIVIPRJ-42, SUIVIPRJ-111]
 op_id_closed: []
-op_url: https://projet.rtbf.be/work_packages/487889
-op_type: "? (?)"
-op_statut: "?"
+op_url: https://projet.rtbf.be/work_packages/SUIVIPRJ-183
+op_type: "Tâche"
+op_statut: "Nouveau"
 op_cree: "2026-12-02"
 op_modifie: "2026-12-02"
+op_id_num: "487889"
 ---
 
 # WP-0013 — Install : menu de fin + conseil
